@@ -181,7 +181,7 @@ class CourtRepoImpl implements CourtRepo {
       return null;
     }
     const result = updatedCourt.toObject();
-    result.isSaved = true;
+    result.isSaved = false;
     const { savedBy, ...removedCourt } = result;
 
     return removedCourt as CourtEntity;
